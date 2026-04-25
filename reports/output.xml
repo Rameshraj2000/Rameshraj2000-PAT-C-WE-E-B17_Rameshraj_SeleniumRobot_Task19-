@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.0 on win32)" generated="2026-04-25T21:31:14.930447" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\GuestUser\Desktop\Guvi Python task\Robot_Task19\tests">
+<suite id="s1-s1" name="Login Test" source="C:\Users\GuestUser\Desktop\Guvi Python task\Robot_Task19\tests\login_test.robot">
+<test id="s1-s1-t1" name="Verify Login Functionality" line="7">
+<kw name="Open Browser To Login Page" owner="keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-04-25T21:31:15.293842" level="INFO">Opening browser 'chrome' to base url 'https://robotsparebinindustries.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-04-25T21:31:15.293523" elapsed="5.676316"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-04-25T21:31:20.970200" elapsed="0.039833"/>
+</kw>
+<doc>Opens Browser and navigates to application</doc>
+<status status="PASS" start="2026-04-25T21:31:15.292622" elapsed="5.717652"/>
+</kw>
+<kw name="Login To Application" owner="keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-04-25T21:31:21.012906" level="INFO">Typing text 'maria' into text field 'id=username'.</msg>
+<arg>id=username</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-25T21:31:21.011813" elapsed="0.277757"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-04-25T21:31:21.291978" level="INFO">Typing text 'thoushallnotpass' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-25T21:31:21.290663" elapsed="0.193602"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-04-25T21:31:21.485871" level="INFO">Clicking button 'xpath=//button[@type='submit']'.</msg>
+<arg>xpath=//button[@type='submit']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-25T21:31:21.485221" elapsed="0.250087"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>id=logout</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-04-25T21:31:21.735529" elapsed="2.210680"/>
+</kw>
+<doc>Enter Username and password and clicks login</doc>
+<status status="PASS" start="2026-04-25T21:31:21.010989" elapsed="2.935366"/>
+</kw>
+<kw name="Verify Login Successful" owner="keywords">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-04-25T21:31:23.974130" level="INFO">Element 'id=logout' is displayed.</msg>
+<arg>id=logout</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-04-25T21:31:23.947510" elapsed="0.026737"/>
+</kw>
+<doc>Verifies Successful login</doc>
+<status status="PASS" start="2026-04-25T21:31:23.946895" elapsed="0.027480"/>
+</kw>
+<kw name="Logout From Application" owner="keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-04-25T21:31:23.975368" level="INFO">Clicking button 'id=logout'.</msg>
+<arg>id=logout</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-04-25T21:31:23.975130" elapsed="0.183464"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-04-25T21:31:24.159026" elapsed="2.418365"/>
+</kw>
+<doc>Logs out Application</doc>
+<status status="PASS" start="2026-04-25T21:31:23.974791" elapsed="2.603094"/>
+</kw>
+<doc>Test Login and Logout Functionality</doc>
+<status status="PASS" start="2026-04-25T21:31:15.290862" elapsed="11.288402"/>
+</test>
+<status status="PASS" start="2026-04-25T21:31:14.990841" elapsed="11.592780"/>
+</suite>
+<status status="PASS" start="2026-04-25T21:31:14.932596" elapsed="11.655176"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="1" fail="0" skip="0">Tests</stat>
+<stat name="Login Test" id="s1-s1" pass="1" fail="0" skip="0">Tests.Login Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
